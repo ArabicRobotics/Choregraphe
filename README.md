@@ -22,7 +22,9 @@ Choose the version that matches your Windows architecture:
 
 ### 2. Choregraphe Software
 * [**Download Choregraphe Installer**](https://drive.google.com/file/d/1nuvB2VWYwbi2FYotQRFYWTTaybOt3Bin/view?usp=drive_link) (Google Drive)
-
+* [**Download Choregraphe Installer for MAC OS**](https://drive.google.com/file/d/1nuvB2VWYwbi2FYotQRFYWTTaybOt3Bin/view?usp=drive_link) (Google Drive) no need for exe compiler SN for MAC : 
+654e-4564-153c-6518-2f44-7562-206e-4c60-5f47-5f45
+  
 ---
 
 ## 🚀 Installation Steps
